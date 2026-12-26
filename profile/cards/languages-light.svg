@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="180" viewBox="0 0 1280 180">
+  <rect width="1280" height="180" rx="16" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2"/>
+  <text x="40" y="40" fill="#7A5E5A" font-family="ui-monospace, monospace" font-size="14">languages</text>
+  <text x="40" y="90" fill="#1E0B0C" font-family="ui-monospace, monospace" font-size="20">PHP 38% · JavaScript 25% · CSS 18% · HTML 12% · TypeScript 7%</text>
+</svg>
