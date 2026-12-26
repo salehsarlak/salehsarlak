@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320">
+  <style>@keyframes pop { 0% { opacity: 0; transform: scale(0.3); } 100% { opacity: 1; transform: scale(1); } } @media (prefers-reduced-motion: reduce) { * { animation: none !important; opacity: 1 !important; } }</style>
+  <rect width="1280" height="320" rx="16" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
+  <!-- Simplified face grid -->
+  <g transform="translate(40,40)">
+    <rect width="240" height="240" rx="8" fill="#1a0c0d"/>
+    <text x="120" y="130" text-anchor="middle" fill="#E1141A" font-family="ui-monospace, monospace" font-size="48" font-weight="700">S</text>
+  </g>
+  <text x="320" y="120" fill="#FBF3EC" font-family="ui-monospace, monospace" font-size="48" font-weight="700">SALEH</text>
+  <text x="320" y="180" fill="#A98F8B" font-family="ui-monospace, monospace" font-size="20">Web Designer & WordPress Developer · Founder of Tarhfam</text>
+  <text x="320" y="220" fill="#A98F8B" font-family="ui-monospace, monospace" font-size="16">Khomein, Iran</text>
+</svg>
