@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="280" viewBox="0 0 1280 280">
+  
+  <style>
+    @keyframes pop {
+      0% { opacity: 0; transform: scale(0.3); }
+      70% { opacity: 1; transform: scale(1.1); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes drawLine {
+      from { stroke-dashoffset: 200; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes fillBar {
+      from { width: 0; }
+      to { width: 100%; }
+    }
+    @keyframes towerDrop {
+      0% { opacity: 0; transform: translateY(-20px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; opacity: 1 !important; transform: none !important; }
+    }
+  </style>
+  <rect width="1280" height="280" rx="16" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2"/>
+  
+    <text x="40" y="28" fill="#7A5E5A" font-family="ui-monospace, monospace" font-size="12">git log --graph --oneline</text>
+    
+      <text x="40" y="50" fill="#7A5E5A" font-family="ui-monospace, monospace" font-size="13">*</text>
+      <text x="60" y="50" fill="#E1141A" font-family="ui-monospace, monospace" font-size="13">4275696</text>
+      <text x="130" y="50" fill="#1E0B0C" font-family="ui-monospace, monospace" font-size="14">Building Nation-notion-lite & OpenBot concepts</text>
+      <text x="1100" y="50" fill="#7A5E5A" font-family="ui-monospace, monospace" font-size="12">today</text>
+      <text x="60" y="70" fill="#F08A80" font-family="ui-monospace, monospace" font-size="12">(HEAD -> main)</text>
+    
+      <text x="40" y="105" fill="#7A5E5A" font-family="ui-monospace, monospace" font-size="13">|</text>
+      <text x="60" y="105" fill="#E1141A" font-family="ui-monospace, monospace" font-size="13">4c65617</text>
+      <text x="130" y="105" fill="#1E0B0C" font-family="ui-monospace, monospace" font-size="14">Learning advanced Tailwind and modern frontend patterns</text>
+      <text x="1100" y="105" fill="#7A5E5A" font-family="ui-monospace, monospace" font-size="12">this week</text>
+      
+    
+      <text x="40" y="160" fill="#7A5E5A" font-family="ui-monospace, monospace" font-size="13">|</text>
+      <text x="60" y="160" fill="#E1141A" font-family="ui-monospace, monospace" font-size="13">5368697</text>
+      <text x="130" y="160" fill="#1E0B0C" font-family="ui-monospace, monospace" font-size="14">Shipped Tarhfam agency and several e-commerce sites</text>
+      <text x="1100" y="160" fill="#7A5E5A" font-family="ui-monospace, monospace" font-size="12">last month</text>
+      
+    
+      <text x="40" y="215" fill="#7A5E5A" font-family="ui-monospace, monospace" font-size="13">|</text>
+      <text x="60" y="215" fill="#E1141A" font-family="ui-monospace, monospace" font-size="13">5374617</text>
+      <text x="130" y="215" fill="#1E0B0C" font-family="ui-monospace, monospace" font-size="14">Started freelancing and founded Tarhfam</text>
+      <text x="1100" y="215" fill="#7A5E5A" font-family="ui-monospace, monospace" font-size="12">2025</text>
+      
+    <line x1="44" y1="55" x2="44" y2="215" stroke="#F08A80" stroke-width="2" stroke-dasharray="4 3" style="animation: drawLine 1.2s ease-out 0.3s both"/>
+  
+  
+</svg>
