@@ -1,0 +1,53 @@
+{
+  "username": "salehsarlak",
+  "shortName": "SALEH",
+  "role": "Web Designer & WordPress Developer · Founder of Tarhfam",
+  "location": "Khomein, Iran",
+  "about": [
+    { "message": "Building Nation-notion-lite & OpenBot concepts", "date": "today" },
+    { "message": "Learning advanced Tailwind and modern frontend patterns", "date": "this week" },
+    { "message": "Shipped Tarhfam agency and several e-commerce sites", "date": "last month" },
+    { "message": "Started freelancing and founded Tarhfam", "date": "2025" }
+  ],
+  "stack": [
+    "WordPress", "PHP", "JavaScript", "HTML", "CSS", "Tailwind", "React", "Next.js",
+    "MySQL", "Elementor", "WooCommerce", "Node.js", "Git", "Figma", "Vite", "TypeScript"
+  ],
+  "projects": [
+    {
+      "name": "Nation-notion-lite",
+      "url": "https://github.com/salehsarlak/Nation-notion-lite",
+      "description": "Beautiful Notion alternative for teams with Board, Calendar, Timeline & drag-and-drop.",
+      "language": "JavaScript",
+      "tags": ["productivity", "kanban", "vanilla-js"]
+    },
+    {
+      "name": "OpenBot-Consept",
+      "url": "https://github.com/salehsarlak/OpenBot-Consept",
+      "description": "Modern AI agent landing page with dark glassmorphism and premium SaaS aesthetic.",
+      "language": "HTML",
+      "tags": ["ai-agents", "tailwind", "landing-page"]
+    },
+    {
+      "name": "Bazaroon",
+      "url": "https://github.com/salehsarlak/-full-stack-e-commerce-shop",
+      "description": "Full-stack e-commerce platform with cart, user panel and admin dashboard.",
+      "language": "PHP",
+      "tags": ["ecommerce", "php", "mysql"]
+    },
+    {
+      "name": "Modern-agency-sass",
+      "url": "https://github.com/salehsarlak/Modern-agency-sass",
+      "description": "Clean, high-converting digital agency landing page built with Tailwind CSS.",
+      "language": "CSS",
+      "tags": ["agency", "tailwind", "landing-page"]
+    }
+  ],
+  "links": {
+    "instagram": "https://instagram.com/salehsarlak",
+    "github": "https://github.com/salehsarlak",
+    "linkedin": "https://linkedin.com/in/salehsarlak",
+    "email": "mailto:sarlaksaleh7@gmail.com"
+  },
+  "accent": "red"
+}
