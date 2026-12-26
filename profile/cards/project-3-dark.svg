@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="160" viewBox="0 0 630 160">
+  <style>@keyframes pop { 0% { opacity: 0; transform: scale(0.3); } 70% { opacity: 1; transform: scale(1.1); } 100% { opacity: 1; transform: scale(1); } } @media (prefers-reduced-motion: reduce) { * { animation: none !important; opacity: 1 !important; } }</style>
+  <rect width="630" height="160" rx="16" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
+  <text x="28" y="40" fill="#FBF3EC" font-family="ui-monospace, monospace" font-size="18" font-weight="700">Modern-agency-sass</text>
+  <text x="28" y="70" fill="#A98F8B" font-family="ui-monospace, monospace" font-size="13">Clean, high-converting digital agency landing page built with Tailwind CSS.</text>
+  <circle cx="36" cy="110" r="5" fill="#E1141A"/>
+  <text x="50" y="114" fill="#FBF3EC" font-family="ui-monospace, monospace" font-size="13">CSS</text>
+  <text x="28" y="140" fill="#A98F8B" font-family="ui-monospace, monospace" font-size="12">#agency  #tailwind  #landing-page</text>
+</svg>
