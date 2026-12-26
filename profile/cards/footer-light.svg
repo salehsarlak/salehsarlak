@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="120" viewBox="0 0 1280 120">
+  <style>@keyframes pop { 0% { opacity: 0; transform: scale(0.3); } 70% { opacity: 1; transform: scale(1.1); } 100% { opacity: 1; transform: scale(1); } } @media (prefers-reduced-motion: reduce) { * { animation: none !important; opacity: 1 !important; } }</style>
+  <rect width="1280" height="120" rx="16" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2"/>
+  <text x="40" y="35" fill="#7A5E5A" font-family="ui-monospace, monospace" font-size="14">$ git push origin main</text>
+  <text x="40" y="80" fill="#E1141A" font-family="ui-monospace, monospace" font-size="16">Everything up-to-date</text>
+</svg>
