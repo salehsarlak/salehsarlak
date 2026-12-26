@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="180" viewBox="0 0 1280 180">
+  <rect width="1280" height="180" rx="16" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2"/>
+  <text x="40" y="40" fill="#7A5E5A" font-family="ui-monospace, monospace" font-size="14">stats</text>
+  <text x="40" y="90" fill="#1E0B0C" font-family="ui-monospace, monospace" font-size="22">Commits 342 · PRs 28 · Issues 15 · Stars 12 · Repos 13</text>
+  <text x="40" y="130" fill="#7A5E5A" font-family="ui-monospace, monospace" font-size="14">(Sample data — real numbers after first Actions run)</text>
+</svg>
