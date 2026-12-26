@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="160" viewBox="0 0 630 160">
+  <style>
+    @keyframes pop { 0% { opacity: 0; transform: scale(0.3); } 70% { opacity: 1; transform: scale(1.1); } 100% { opacity: 1; transform: scale(1); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; opacity: 1 !important; } }
+  </style>
+  <rect width="630" height="160" rx="16" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2"/>
+  <text x="28" y="40" fill="#1E0B0C" font-family="ui-monospace, monospace" font-size="18" font-weight="700">Nation-notion-lite</text>
+  <text x="28" y="70" fill="#7A5E5A" font-family="ui-monospace, monospace" font-size="13">Beautiful Notion alternative for teams with Board, Calendar, Timeline & drag-and…</text>
+  <circle cx="36" cy="110" r="5" fill="#E1141A"/>
+  <text x="50" y="114" fill="#1E0B0C" font-family="ui-monospace, monospace" font-size="13">JavaScript</text>
+  <text x="28" y="140" fill="#7A5E5A" font-family="ui-monospace, monospace" font-size="12">#productivity  #kanban  #vanilla-js</text>
+</svg>
